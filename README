@@ -1,0 +1,3 @@
+Build Steps
+    Execute shell
+        Command: cp -rf * /home/jenkins/src
